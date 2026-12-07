@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Purchases and refunds
+    url: https://help.steampowered.com/
+    about: Steam sells Pitch Please!, so Steam Support handles payments, refunds and your library.
+  - name: Questions and private matters
+    url: https://experiment.games/support
+    about: Anything that isn't a bug, or that shouldn't be public, goes to support@experiment.games.

@@ -1,0 +1,49 @@
+name: Modding problem
+description: Something goes wrong making or running a mod, in the Mod Studio or in the game's Lua API.
+labels: [modding, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a mod that someone else made, tell its author first: they know it best. Report here when
+        the game, the Mod Studio or the scripting API itself seems to be at fault.
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead. Include any error the game or the Mod Studio showed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: code
+    attributes:
+      label: The smallest script or content that shows it
+      description: A few lines of Lua or JSON that make it happen, if you can narrow it down.
+      render: lua
+
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - In the game
+        - In the Mod Studio
+        - In both
+    validations:
+      required: true

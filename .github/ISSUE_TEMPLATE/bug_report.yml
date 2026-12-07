@@ -1,0 +1,75 @@
+name: Bug report
+description: Something in Pitch Please! doesn't work as it should.
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please [search the open issues](https://github.com/experiment-games/pitch-please-issues/issues) first: if someone has
+        reported it already, add what you know there instead.
+
+        Don't post personal details, such as your email address or full names.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected to see instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: The steps that lead to it, as exactly as you can. Screenshots help; drag them in here.
+      placeholder: |
+        1. Open the Duinhaven scenario
+        2. Build a WiFi access point on a dune top
+        3. ...
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: The version you play, such as 1.0.2. The crash report's first line has it too.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Steam Deck
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mods
+    attributes:
+      label: Were mods on?
+      description: If it only happens with a mod, tell us which one below.
+      options:
+        - No mods
+        - Yes, mods were on
+    validations:
+      required: true
+
+  - type: input
+    id: which-mods
+    attributes:
+      label: Which mods?
+      description: Their names, or links to them on the Workshop.
+
+  - type: textarea
+    id: report
+    attributes:
+      label: Crash report
+      description: If the game showed its recovery screen, press Copy there and paste the report here.
+      render: text
